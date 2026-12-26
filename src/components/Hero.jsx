@@ -30,7 +30,7 @@ export default function Hero({ onOpenResume }) {
     },
     {
       label: "Portfolio Work",
-      value: "4+",
+      value: "8+",
       subtext: "Projects",
       icon: FolderGit2,
     },

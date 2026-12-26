@@ -130,7 +130,7 @@ export const projects = [
       "Frontend & API deployed on Render"
     ],
     liveUrl: "https://task-manager-frontend-7qxt.onrender.com",
-    githubUrl: "https://github.com/karthikhm171205-dev/-task-manager"
+    githubUrl: "https://github.com/karthikhm171205-dev/task-manager"
   },
   {
     id: "personal-portfolio",

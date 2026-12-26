@@ -127,9 +127,9 @@ export const projects = [
       "JWT authentication & protected routes",
       "Task CRUD operations (Create, Read, Update, Delete)",
       "MongoDB Atlas cloud integration",
-      "Frontend & API deployed on Render"
+      "Frontend & API deployed on Vercel"
     ],
-    liveUrl: "https://task-manager-frontend-7qxt.onrender.com",
+    liveUrl: "https://task-manager-xi-seven-72.vercel.app",
     githubUrl: "https://github.com/karthikhm171205-dev/task-manager"
   },
   {

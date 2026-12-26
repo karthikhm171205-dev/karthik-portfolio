@@ -110,7 +110,7 @@ export const projects = [
       "Order management system",
       "RESTful backend APIs with MongoDB Atlas"
     ],
-    liveUrl: "https://ecommerce-app-qr67.onrender.com/",
+    liveUrl: "https://ecommerce-pi-five-67.vercel.app",
     githubUrl: "https://github.com/karthikhm171205-dev/ecommerce"
   },
   {
